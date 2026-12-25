@@ -1,4 +1,4 @@
-# Crosstown
+<h1><img src="docs/icon.png" alt="Crosstown App Icon" width="40" valign="middle" /> &nbsp;Crosstown</h1>
 
 A trip planner for the Greater Toronto Area that compares transit,
 park-and-ride and bike-and-ride trips side by side, by travel time and by
@@ -95,8 +95,8 @@ Requirements: macOS with [Homebrew](https://brew.sh), Python 3, about 8 GB of
 free memory (about 3 more while the Reach map is in use) and 5 GB of disk space.
 
 ```bash
-git clone https://github.com/zorral0/gta-router.git
-cd gta-router
+git clone https://github.com/zorral0/crosstown.git
+cd crosstown
 cp metrolinx.env.example metrolinx.env   # then add your Metrolinx key
 bash setup.sh    # installs Java and osmium, downloads the engine, feeds and map, builds the graph
 bash run.sh      # starts the engine and the web app, and opens it in your browser
