@@ -1,4 +1,4 @@
-# GTA Router
+# Crosstown
 
 A trip planner for the Greater Toronto Area that compares transit,
 park-and-ride and bike-and-ride trips side by side, by travel time and by
@@ -6,7 +6,7 @@ what the trip actually costs.
 
 https://github.com/user-attachments/assets/b8d44b34-9597-4cbe-99db-b77eb083000c
 
-![GTA Router: the trip panel over a map of Toronto with the subway and GO lines drawn on it](docs/screenshot.png)
+![Crosstown: the trip panel over a map of Toronto with the subway and GO lines drawn on it](docs/screenshot.png)
 
 ## Why I built it
 
