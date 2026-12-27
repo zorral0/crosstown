@@ -6,7 +6,7 @@ what the trip actually costs.
 
 https://github.com/user-attachments/assets/b8d44b34-9597-4cbe-99db-b77eb083000c
 
-![Crosstown native iOS overview comparing transit, park-and-ride, and subway boarding guidance across the GTA](docs/hero.png)
+![Crosstown native iOS overview comparing transit, park-and-ride, and subway boarding guidance across the GTA](docs/hero.png?v=3)
 
 [Watch the walkthrough video (1080p)](https://github.com/zorral0/crosstown/releases/tag/v1.0)
 
