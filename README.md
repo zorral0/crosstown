@@ -1,4 +1,4 @@
-<h1><img src="docs/icon.png" alt="Crosstown App Icon" width="40" valign="middle" /> &nbsp;Crosstown</h1>
+<h1><img src="docs/icon.png?v=2" alt="Crosstown App Icon" width="40" valign="middle" /> &nbsp;Crosstown</h1>
 
 A trip planner for the Greater Toronto Area that compares transit,
 park-and-ride and bike-and-ride trips side by side, by travel time and by
