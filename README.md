@@ -6,7 +6,11 @@ what the trip actually costs.
 
 https://github.com/user-attachments/assets/b8d44b34-9597-4cbe-99db-b77eb083000c
 
-![Crosstown: the trip panel over a map of Toronto with the subway and GO lines drawn on it](docs/screenshot.png)
+![Crosstown native iOS overview comparing transit, park-and-ride, and subway boarding guidance across the GTA](docs/hero.png)
+
+| Park & Ride Comparison | Subway Car Boarding | Lakeshore East GO |
+| :---: | :---: | :---: |
+| ![Park and ride comparison](docs/01_park_and_ride.png) | ![Subway car boarding guidance](docs/02_subway_boarding.png) | ![Lakeshore East GO route](docs/03_lakeshore_go.png) |
 
 ## Why I built it
 
